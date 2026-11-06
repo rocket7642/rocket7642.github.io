@@ -7,5 +7,4 @@ starterText.onclick = function() {
     else {
         starterText.style.color = "blue";
     }
-    
 }

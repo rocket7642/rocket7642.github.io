@@ -1,0 +1,18 @@
+#square {
+    background:red; 
+    width:100px;
+    height:100px;
+    position:absolute;
+    left:50px;
+    top:50px;
+    animation: expandAndContract 5s infinite;
+}
+
+@keyframes expandAndContract {
+    50%{
+        width:200px;
+        height:200px;
+        transform:rotate(180deg);
+        left:200px;
+    }
+}
