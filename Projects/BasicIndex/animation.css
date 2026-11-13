@@ -1,11 +1,24 @@
+body {
+    justify-content:center; /*scroll bars, movables*/
+    align-items:center; /*images or sub divs*/
+    text-align:center; /*text*/
+}
+
 #square {
     background:red; 
     width:100px;
     height:100px;
     position:absolute;
     left:50px;
-    top:50px;
+    top:90%; /*Last 10 percent of the page*/
+    scale:0.5;
     animation: expandAndContract 5s infinite;
+}
+
+#relativeHolder{
+    width:400px;
+    height:400px;
+    position:relative;
 }
 
 @keyframes expandAndContract {
