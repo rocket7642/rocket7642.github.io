@@ -1,0 +1,65 @@
+<head>
+    <title>My Pizza</title>
+    <link rel="stylesheet" href="pizza.css">
+</head>
+<body>
+    <h1>Slice of Pizza Pie</h1>
+    <h2>Order what you want!</h2>
+
+    <div> <!-- This is where sizes are -->
+        <h4>Size</h4>
+        Small 10", Medium 12", Large 14" <br> 
+        <input type="range" id="sizeInput" min="10" max="14" step="2">
+    </div>
+
+    <div> <!-- This is where crusts are -->
+        <h4>Crust</h4>
+        Choose your crust: <br>
+        <select id="crustInput">
+            <option value="DeepDish">Deep Dish</option>
+            <option value="Thin">Thin</option>
+            <option value="Pan">Pan</option>
+            <option value="Stuffed">Stuffed</option>
+        </select>
+    </div>
+
+    <div> <!-- This is where sauces are -->
+        <h4>Sauce</h4>
+        Choose your sauce: <br>
+        <input type="radio" name="sauce" value="Red" checked>Red</input>
+        <input type="radio" name="sauce" value="White">White</input>
+        <input type="radio" name="sauce" value="Pesto">Pesto</input>
+        <input type="radio" name="sauce" value="BBQ">BBQ</input>
+        <input type="radio" name="sauce" value="None">None</input>
+    </div>
+
+    <!-- Toppings and Extras if you are done with what is above -->
+    <div>
+        <h4>Toppings</h4>
+        Choose your toppings (+$1.00 each, max 5): <br>
+        <input type="checkbox" name="topping" value="Pepperoni">Pepperoni</input><br>
+        <input type="checkbox" name="topping" value="Sausage">Sausage</input><br>
+        <input type="checkbox" name="topping" value="Mushrooms">Mushrooms</input><br>
+        <input type="checkbox" name="topping" value="Bacon">Bacon</input><br>
+        <input type="checkbox" name="topping" value="Pineapple">Pineapple</input><br>
+        <input type="checkbox" name="topping" value="Olives">Olives</input><br>
+        <input type="checkbox" name="topping" value="BlackOlives">Black Olives</input><br>
+        <input type="checkbox" name="topping" value="Corn">Corn</input><br>
+        <input type="checkbox" name="topping" value="Shrimp">Shrimp</input><br>
+    </div>
+
+    <div> <!-- This is where extras are -->
+        <h4>Extras</h4>
+        Choose your extras: <br>
+        <input type="checkbox" name="extra" value="ExtraCheese">Extra Cheese (+$2.00)</input>
+        <input type="checkbox" name="extra" value="ExtraSauce">Extra Sauce (+$1.00)</input>
+    </div>
+
+    <div> <!-- This is where delivery information is -->
+        <h4>Delivery Information</h4>
+        <p>Please enter the zip code: (98272)</p>
+        <input type="text" id="zipInput">
+    </div>
+
+    <script src="pizza.js"></script>
+</body>
